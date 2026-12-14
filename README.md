@@ -1,3 +1,3 @@
 # My first project 
 
-## This is subtitle.
+## this is a brief descrition about my first commit project. 
